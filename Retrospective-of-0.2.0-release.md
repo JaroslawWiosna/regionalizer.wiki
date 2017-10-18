@@ -5,6 +5,8 @@ attendees:
  - JaroslawWiosna
  - kermit10000000
 
+---
+
 start 17:21
 
 ---
