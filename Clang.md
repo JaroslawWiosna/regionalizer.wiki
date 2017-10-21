@@ -105,6 +105,9 @@ Here are with different style(default ment by when you run it with file when the
 Here we will talk about the possible flags in the file:
 
 First is style:
+
 As I mentioned them before they are described in the given file but here you have a file based on WebKit style: [https://mydeveloperday.wordpress.com/2015/08/17/formatting-c-with-clang-format/](https://mydeveloperday.wordpress.com/2015/08/17/formatting-c-with-clang-format/)
+
 Then are the flags:
+
 They are being described in here: [http://clang.llvm.org/docs/ClangFormatStyleOptions.html](http://clang.llvm.org/docs/ClangFormatStyleOptions.html). I am not describing them here because there is a lot of them and they are well described there. Although, I will present the one we will choose on the meeting in here.
