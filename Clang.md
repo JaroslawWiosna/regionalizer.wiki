@@ -45,8 +45,10 @@ What are the styles? [https://clang.llvm.org/docs/ClangFormatStyleOptions.html](
 How can i run the clang in the whole repo?
 Well you can:
 > use the clang-format.py and vim to do this. 
-or
-> find regionalizer -iname *.hpp -o -iname *.cpp | xargs clang-format -i -style=WebKit
+or enter
+> ```sh
+find regionalizer -iname *.hpp -o -iname *.cpp | xargs clang-format -i -style=WebKit
+```
 In the second way you can modify on what type of files you will make a change(.hpp and .cpp) and in which style.
 
 Now this was easy way to use the default styles etc but there is a way to the define your own scheme. 
