@@ -7,8 +7,11 @@ http://clang.llvm.org/cxx_status.html
 So to start there are many version of this feature. The most basic one in my opinion is simply the "clang" itself that can be downloaded by typing:
 > sudo pacman -S clang
 Then we can use it in our repo. Here is an example
-> cd regionalizer/FlagParser/
-> clang FlagParser.cpp 
+```sh
+cd regionalizer/FlagParser/
+```
+clang FlagParser.cpp 
+```
 ![obraz](https://user-images.githubusercontent.com/24940166/31839673-700e5c3a-b5e2-11e7-85a7-a2a9100afafb.png)
 At the start with this tool we will have a lot of problems with using this tool like it will show us warnings about c++ 11. It is because you can use clang for many version of c++.
 
