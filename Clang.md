@@ -65,19 +65,33 @@ find regionalizer -iname *.hpp -o -iname *.cpp | xargs clang-format -i -style=fi
 Here were and example .clang-format file created by me:
 
 >BasedOnStyle: Chromium
+
 AlignTrailingComments: true
+
 AllowShortIfStatementsOnASingleLine: false
+
 BreakBeforeBraces: Attach
+
 ColumnLimit: 0
+
 IndentWidth: 4
+
 KeepEmptyLinesAtTheStartOfBlocks: true
+
 Language: Cpp
+
 MaxEmptyLinesToKeep: 4
+
 ObjCSpaceAfterProperty: true
+
 ObjCSpaceBeforeProtocolList: false
+
 PointerBindsToType: false
+
 SpacesBeforeTrailingComments: 1
+
 TabWidth: 4
+
 UseTab: Never
 
 And here is the result of the changes created with the given in the example of the .clang-format file flags:
