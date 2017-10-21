@@ -5,9 +5,11 @@ To show you tools to auto-format your c++ files with witespaces, tabs etc. with 
 # Clang
 http://clang.llvm.org/cxx_status.html
 So to start there are many version of this feature. The most basic one in my opinion is simply the "clang" itself that can be downloaded by typing:
-> sudo pacman -S clang
-Then we can use it in our repo. Here is an example
 ```sh
+sudo pacman -S clang
+```
+Then we can use it in our repo. Here is an example
+sh
 cd regionalizer/FlagParser/
 
 clang FlagParser.cpp 
