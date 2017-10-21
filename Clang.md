@@ -1,3 +1,4 @@
+# The idea behind the clang
 What is the purpose of this page?
 To show you tools to auto-format your c++ files with witespaces, tabs etc. with one click or command! And also if every commiter will use it there will be no more faults in clean codes and differences in style in the repo! 👍 
 
