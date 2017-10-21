@@ -63,8 +63,8 @@ Then you have to use it to run the changes in the following way:
 find regionalizer -iname *.hpp -o -iname *.cpp | xargs clang-format -i -style=file
 ```
 Here were and example .clang-format file created by me:
-BasedOnStyle: Chromium
 
+>BasedOnStyle: Chromium
 AlignTrailingComments: true
 AllowShortIfStatementsOnASingleLine: false
 BreakBeforeBraces: Attach
