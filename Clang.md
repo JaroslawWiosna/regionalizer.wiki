@@ -18,11 +18,17 @@ Maybe more will be added in the future about this.
 
 To first get it we can use the instruction given on the page [https://staxmanade.com/2015/01/how-to-install-clang-format-and-formatting-objective-c-files/](https://staxmanade.com/2015/01/how-to-install-clang-format-and-formatting-objective-c-files/) : 
 > rm -rf ./clang-format/ && mkdir -p ./clang-format
+
 > curl 'releases.llvm.org/5.0.0/clang+llvm-5.0.0-aarch64-linux-gnu.tar.xzz' -o './clang-format/clang-format.tar.xz'
+
 > tar xvfJ clang-format/clang-format.tar.xz -C ./clang-format
+
 > rm -f ~/bin/clang-format
+
 > ln -s $(pwd)/$(find clang-format | grep bin/clang-format$) ~/bin/clang-format
+
 > clang-format --help
+
 First command is to create a folder to keep clang-format and delete if it was already created(the first part rm -rf ./clang-format/ is not needed if we create it for the first time)
 The second command download the library zipped file from the site. I put the link to get it for arch linux 64 but the full list is here: [http://releases.llvm.org/download.html](http://releases.llvm.org/download.html)
 The third command open the zipped file.
