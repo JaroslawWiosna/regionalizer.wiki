@@ -44,9 +44,9 @@ It will make format using WebKit style on all cpp and hpp files in the given fol
 What are the styles? [https://clang.llvm.org/docs/ClangFormatStyleOptions.html](https://clang.llvm.org/docs/ClangFormatStyleOptions.html) Here on this page you can check what types of style are and what is each of them.
 How can i run the clang in the whole repo?
 Well you can:
-> use the clang-format.py and vim to do this. 
-or enter
-> ```sh
+- use the clang-format.py and vim to do this. 
+- enter the following line:
+```sh
 find regionalizer -iname *.hpp -o -iname *.cpp | xargs clang-format -i -style=WebKit
 ```
 In the second way you can modify on what type of files you will make a change(.hpp and .cpp) and in which style.
