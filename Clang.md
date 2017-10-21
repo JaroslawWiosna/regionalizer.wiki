@@ -54,8 +54,36 @@ Well you can:
 ```sh
 find regionalizer -iname *.hpp -o -iname *.cpp | xargs clang-format -i -style=WebKit
 ```
-In the second way you can modify on what type of files you will make a change(.hpp and .cpp) and in which style.
+In the second way you can modify on what type of files you will make a change(.hpp and .cpp) and in which style. To run this command you should be out of the repo files. (like in home in console you run it)
 
 Now this was easy way to use the default styles etc but there is a way to the define your own scheme. 
-You have to make a ./clang-format file and use it to run the changes in the following way:
-TBD
+First you have to make a ./clang-format file.
+Then you have to use it to run the changes in the following way:
+```sh
+find regionalizer -iname *.hpp -o -iname *.cpp | xargs clang-format -i -style=file
+```
+Here were and example .clang-format file created by me:
+BasedOnStyle: Chromium
+
+AlignTrailingComments: true
+AllowShortIfStatementsOnASingleLine: false
+BreakBeforeBraces: Attach
+ColumnLimit: 0
+IndentWidth: 4
+KeepEmptyLinesAtTheStartOfBlocks: true
+Language: Cpp
+MaxEmptyLinesToKeep: 4
+ObjCSpaceAfterProperty: true
+ObjCSpaceBeforeProtocolList: false
+PointerBindsToType: false
+SpacesBeforeTrailingComments: 1
+TabWidth: 4
+UseTab: Never
+
+And here is the result of the changes created with the given in the example of the .clang-format file flags:
+![obraz](https://user-images.githubusercontent.com/24940166/31853862-598af032-b690-11e7-8c28-eeb6360ffaca.png)
+Here are with different style(default ment by when you run it with file when there is no .clang-format file.
+![obraz](https://user-images.githubusercontent.com/24940166/31853780-f4bfaebe-b68e-11e7-853b-c0a8e9fdbca6.png)
+
+Here we will talk about the possible flags in the file:
+**TBD**
