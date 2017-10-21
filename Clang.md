@@ -39,7 +39,7 @@ The last 6th command is the example of clang-format command. If it works it mean
 So lets write the example command using clang-format:
 ```sh
 clang-format -i -style=WebKit *.cpp *.hpp
-```sh
+```
 It will make format using WebKit style on all cpp and hpp files in the given folder(NOT THE WHOLE REPO).
 What are the styles? [https://clang.llvm.org/docs/ClangFormatStyleOptions.html](https://clang.llvm.org/docs/ClangFormatStyleOptions.html) Here on this page you can check what types of style are and what is each of them.
 How can i run the clang in the whole repo?
