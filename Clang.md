@@ -9,7 +9,7 @@ So to start there are many version of this feature. The most basic one in my opi
 sudo pacman -S clang
 ```
 Then we can use it in our repo. Here is an example
-sh
+```sh
 cd regionalizer/FlagParser/
 
 clang FlagParser.cpp 
