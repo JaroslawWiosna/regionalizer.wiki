@@ -81,8 +81,11 @@ TabWidth: 4
 UseTab: Never
 
 And here is the result of the changes created with the given in the example of the .clang-format file flags:
+
 ![obraz](https://user-images.githubusercontent.com/24940166/31853862-598af032-b690-11e7-8c28-eeb6360ffaca.png)
+
 Here are with different style(default ment by when you run it with file when there is no .clang-format file.
+
 ![obraz](https://user-images.githubusercontent.com/24940166/31853780-f4bfaebe-b68e-11e7-853b-c0a8e9fdbca6.png)
 
 Here we will talk about the possible flags in the file:
