@@ -104,4 +104,7 @@ Here are with different style(default ment by when you run it with file when the
 
 Here we will talk about the possible flags in the file:
 
+First is style:
+As I mentioned them before they are described in the given file but there is table that describes most differences:
+
 **TBD**
