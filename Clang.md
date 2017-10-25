@@ -62,6 +62,8 @@ Then you have to use it to run the changes in the following way:
 ```sh
 find regionalizer -iname *.hpp -o -iname *.cpp | xargs clang-format -i -style=file
 ```
+IMPORTANT: You have to be one level higher than repo in files to run this command. It will auto change the file on .clang-format
+
 Here were and example .clang-format file created by me:
 
 > BasedOnStyle: Chromium
@@ -110,4 +112,35 @@ As I mentioned them before they are described in the given file but here you hav
 
 Then are the flags:
 
-They are being described in here: [http://clang.llvm.org/docs/ClangFormatStyleOptions.html](http://clang.llvm.org/docs/ClangFormatStyleOptions.html). I am not describing them here because there is a lot of them and they are well described there. Although, I will present the one we will choose on the meeting in here.
+They are being described in here: [http://clang.llvm.org/docs/ClangFormatStyleOptions.html](http://clang.llvm.org/docs/ClangFormatStyleOptions.html). I am not describing them here because there is a lot of them and they are well described there. 
+Flags we use in our repo are:
+BasedOnStyle: LLVM
+UseTab: Never
+# comment with namespace type after namespace closing brace
+FixNamespaceComments: true
+# case is one tab ahead of switch
+IndentCaseLabels: true
+IndentWidth: 4
+Language: Cpp
+MaxEmptyLinesToKeep: 3
+
+# for example getter will take three lines instead of one
+AllowShortFunctionsOnASingleLine: false
+# same for spaces using braces(new space)
+AllowShortBlocksOnASingleLine: false
+# custom to make our own BraceWrapping
+BreakBeforeBraces: Custom
+BraceWrapping:
+    AfterClass: true
+    AfterControlStatement: false
+    AfterEnum : true
+    AfterFunction : false
+    AfterNamespace : false
+    AfterStruct : false
+    AfterUnion : false
+    BeforeCatch : true
+    BeforeElse : false
+    IndentBraces : false
+#option for pointer location like &vector instead of & vector
+PointerAlignment: Right
+
