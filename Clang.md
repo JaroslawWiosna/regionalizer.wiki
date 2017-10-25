@@ -114,21 +114,22 @@ Then are the flags:
 
 They are being described in here: [http://clang.llvm.org/docs/ClangFormatStyleOptions.html](http://clang.llvm.org/docs/ClangFormatStyleOptions.html). I am not describing them here because there is a lot of them and they are well described there. 
 Flags we use in our repo are:
+
 BasedOnStyle: LLVM
 UseTab: Never
-# comment with namespace type after namespace closing brace
+- comment with namespace type after namespace closing brace
 FixNamespaceComments: true
-# case is one tab ahead of switch
+- case is one tab ahead of switch
 IndentCaseLabels: true
 IndentWidth: 4
 Language: Cpp
 MaxEmptyLinesToKeep: 3
 
-# for example getter will take three lines instead of one
+- for example getter will take three lines instead of one
 AllowShortFunctionsOnASingleLine: false
-# same for spaces using braces(new space)
+- same for spaces using braces(new space)
 AllowShortBlocksOnASingleLine: false
-# custom to make our own BraceWrapping
+- custom to make our own BraceWrapping
 BreakBeforeBraces: Custom
 BraceWrapping:
     AfterClass: true
@@ -141,6 +142,6 @@ BraceWrapping:
     BeforeCatch : true
     BeforeElse : false
     IndentBraces : false
-#option for pointer location like &vector instead of & vector
+- option for pointer location like &vector instead of & vector
 PointerAlignment: Right
 
