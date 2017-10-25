@@ -116,21 +116,35 @@ They are being described in here: [http://clang.llvm.org/docs/ClangFormatStyleOp
 Flags we use in our repo are:
 
 BasedOnStyle: LLVM
+
 UseTab: Never
+
 + comment with namespace type after namespace closing brace
+
 FixNamespaceComments: true
+
 + case is one tab ahead of switch
+
 IndentCaseLabels: true
+
 IndentWidth: 4
+
 Language: Cpp
+
 MaxEmptyLinesToKeep: 3
 
 + for example getter will take three lines instead of one
+
 AllowShortFunctionsOnASingleLine: false
+
 + same for spaces using braces(new space)
+
 AllowShortBlocksOnASingleLine: false
+
 + custom to make our own BraceWrapping
+
 BreakBeforeBraces: Custom
+
 BraceWrapping:
     AfterClass: true
     AfterControlStatement: false
@@ -143,5 +157,6 @@ BraceWrapping:
     BeforeElse : false
     IndentBraces : false
 + option for pointer location like &vector instead of & vector
+
 PointerAlignment: Right
 
