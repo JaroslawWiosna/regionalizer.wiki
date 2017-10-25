@@ -146,16 +146,27 @@ AllowShortBlocksOnASingleLine: false
 BreakBeforeBraces: Custom
 
 BraceWrapping:
-    AfterClass: true
-    AfterControlStatement: false
-    AfterEnum : true
-    AfterFunction : false
-    AfterNamespace : false
-    AfterStruct : false
-    AfterUnion : false
-    BeforeCatch : true
-    BeforeElse : false
-    IndentBraces : false
+    
+AfterClass: true
+   
+AfterControlStatement: false
+    
+AfterEnum : true
+    
+AfterFunction : false
+    
+AfterNamespace : false
+    
+AfterStruct : false
+    
+AfterUnion : false
+    
+BeforeCatch : true
+    
+BeforeElse : false
+    
+IndentBraces : false
+
 + option for pointer location like &vector instead of & vector
 
 PointerAlignment: Right
