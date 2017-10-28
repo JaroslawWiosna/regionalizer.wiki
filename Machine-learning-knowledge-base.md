@@ -17,6 +17,7 @@ http://www.r2d3.us/visual-intro-to-machine-learning-part-1/
 
 ---
 
+http://playground.tensorflow.org/
 https://www.cs.put.poznan.pl/mkomosinski/materialy/optymalizacja/Wprowadzenie.pdf 
 
 
