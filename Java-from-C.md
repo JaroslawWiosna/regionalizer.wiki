@@ -3,10 +3,10 @@ currently checking it but only with codeblocks so far technical problems to run 
 
 First what you will need to have are changes in a compiler. Since this mix of java and C++ use a library from java in C++ code you need to link that library. If you use code blocks like me you can do this by going to: Settings-> Compiler..-> Search directories and add two paths to where you have jdk(mentioned from now as pathToJdk.
 Things you have to add are:
-```
+```sh
 "pathToJdk\include"
 "pathToJdk\include\win32"
-```sh
+```
 
 Example here:
 
