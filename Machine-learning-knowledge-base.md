@@ -20,5 +20,9 @@ http://www.r2d3.us/visual-intro-to-machine-learning-part-1/
 http://playground.tensorflow.org/
 https://www.cs.put.poznan.pl/mkomosinski/materialy/optymalizacja/Wprowadzenie.pdf 
 
+---
 
+### 3. Bayesian Optimization of Hyper Parameters 
 
+[![3. Bayesian Optimization of Hyper Parameters ](https://img.youtube.com/vi/cWQDeB9WqvU/0.jpg)](
+https://www.youtube.com/watch?v=cWQDeB9WqvU)
