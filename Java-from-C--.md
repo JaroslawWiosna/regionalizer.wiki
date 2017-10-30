@@ -7,5 +7,7 @@ Things you have to add are:
 "pathToJdk\include"
 "pathToJdk\include\win32"
 ```sh
+
 Example here:
+
 ![obraz](https://user-images.githubusercontent.com/24940166/32193374-596c7c0a-bdb7-11e7-81a8-aea9aaf6c499.png)
