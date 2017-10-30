@@ -36,7 +36,7 @@ For C:
 
 ![obraz](https://user-images.githubusercontent.com/24940166/32195876-03cdbf9a-bdbf-11e7-947b-d8641f5b5687.png)
 
-That is worth checking when you have problems like "nfunction 'void invoke_class(JNIEnv*)':| C:\workspaceCodeBlocks\callingjavafromc\main.cpp|31|error: base operand of '->' has non-pointer type 'JNIEnv|"
+That is worth checking when you have problems like "function 'void invoke_class(JNIEnv*)':| C:\workspaceCodeBlocks\callingjavafromc\main.cpp|31|error: base operand of '->' has non-pointer type 'JNIEnv|"
 
 But basicly tl;dr is that you have:
 
