@@ -28,7 +28,7 @@ http://hildstrom.com/projects/jni/index.html
 
 or here:
 
-https://www.codeproject.com/Articles/22881/How-to-Call-Java-Functions-from-C-Using-JNI  ( als here is how to modify **to run in C instead of C++** ! )
+https://www.codeproject.com/Articles/22881/How-to-Call-Java-Functions-from-C-Using-JNI  ( also here is how to modify **to run in C instead of C++** ! )
 
 But basicly tl;dr is that you have:
 
