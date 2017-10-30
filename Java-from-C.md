@@ -1,7 +1,9 @@
 TBD
 currently checking it but only with codeblocks so far technical problems to run both
 
-First what you will need to have are changes in a compiler. Since this mix of java and C++ use a library from java in C++ code you need to link that library. If you use code blocks like me you can do this by going to: Settings-> Compiler..-> Search directories and add two paths to where you have jdk(mentioned from now as pathToJdk.
+### Before you start coding:
+
+First what you will need to have are changes in a compiler. Since this mix of java and C++ use a library "jni.h" from java in C++ code you need to link that library. If you use code blocks like me you can do this by going to: Settings-> Compiler..-> Search directories and add two paths to where you have jdk(mentioned from now as pathToJdk.
 Things you have to add are:
 ```sh
 "pathToJdk\include"
@@ -11,3 +13,18 @@ Things you have to add are:
 Example here:
 
 ![obraz](https://user-images.githubusercontent.com/24940166/32193374-596c7c0a-bdb7-11e7-81a8-aea9aaf6c499.png)
+
+Now if you will have errors like:
+TBD - not solved yet.
+
+
+### About the code:
+You will need both java and C++ code,
+example can be found here: 
+http://hildstrom.com/projects/jni/index.html
+or here:
+https://www.codeproject.com/Articles/22881/How-to-Call-Java-Functions-from-C-Using-JNI  ( als here is how to modify **to run in C instead of C++** ! )
+
+But basicly tl;dr is that you have
+- one java file with it's structure that is class and within main function and other function
+- one C++ file with create jvm function that will create you something like an java instance, one invoke_class where you define all the java classes, functions and arguments you want to pass into this functions, one main where you just run everything
