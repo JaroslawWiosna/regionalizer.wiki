@@ -26,7 +26,15 @@ http://hildstrom.com/projects/jni/index.html
 
 or here:
 
-https://www.codeproject.com/Articles/22881/How-to-Call-Java-Functions-from-C-Using-JNI  ( also here is how to modify **to run in C instead of C++** ! )
+https://www.codeproject.com/Articles/22881/How-to-Call-Java-Functions-from-C-Using-JNI  ( also here is how to modify **to run in C instead of C++** ! -> example below):
+
+For C++:
+
+![obraz](https://user-images.githubusercontent.com/24940166/32195838-eadf837e-bdbe-11e7-9aea-07985e5c701b.png)
+
+For C:
+
+![obraz](https://user-images.githubusercontent.com/24940166/32195876-03cdbf9a-bdbf-11e7-947b-d8641f5b5687.png)
 
 But basicly tl;dr is that you have:
 
