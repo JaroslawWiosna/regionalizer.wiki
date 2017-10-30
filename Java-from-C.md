@@ -42,3 +42,11 @@ But basicly tl;dr is that you have:
 
 - one java file with it's structure that is class and within main function and other function
 - one C++ file with create jvm function that will create you something like an java instance, one invoke_class where you define all the java classes, functions and arguments you want to pass into this functions, one main where you just run everything
+
+New problems:
+I have 32 bits compiler and 64bit jdk(info from stackoverflow https://stackoverflow.com/questions/17070879/jni-java-to-c-in-eclipse-undefined-reference-to-imp-jni-createjavavm12 ) because i get error
+obj\Debug\main.o||In function `Z9create_vmPP7JavaVM_':|
+C:\workspaceCodeBlocks\callingjavafromc\main.cpp|15|undefined reference to `_imp__JNI_CreateJavaVM@12'| ) in line rv = JNI_CreateJavaVM(jvm, (void**)&env, &args);
+
+
+
