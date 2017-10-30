@@ -19,12 +19,18 @@ TBD - not solved yet.
 
 
 ### About the code:
+
 You will need both java and C++ code,
+
 example can be found here: 
+
 http://hildstrom.com/projects/jni/index.html
+
 or here:
+
 https://www.codeproject.com/Articles/22881/How-to-Call-Java-Functions-from-C-Using-JNI  ( als here is how to modify **to run in C instead of C++** ! )
 
-But basicly tl;dr is that you have
+But basicly tl;dr is that you have:
+
 - one java file with it's structure that is class and within main function and other function
 - one C++ file with create jvm function that will create you something like an java instance, one invoke_class where you define all the java classes, functions and arguments you want to pass into this functions, one main where you just run everything
