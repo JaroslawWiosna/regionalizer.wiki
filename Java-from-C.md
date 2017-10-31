@@ -13,8 +13,18 @@ Example here:
 
 ![obraz](https://user-images.githubusercontent.com/24940166/32193374-596c7c0a-bdb7-11e7-81a8-aea9aaf6c499.png)
 
-Now if you will have errors like:
-TBD - not solved yet.
+Now you can have the following problem like me:
+
+I had 32 bits compiler in code::blocks and 64bit jdk(info from stackoverflow https://stackoverflow.com/questions/17070879/jni-java-to-c-in-eclipse-undefined-reference-to-imp-jni-createjavavm12 ) because i get error
+obj\Debug\main.o||In function `Z9create_vmPP7JavaVM_':|
+C:\workspaceCodeBlocks\callingjavafromc\main.cpp|15|undefined reference to `_imp__JNI_CreateJavaVM@12'| ) in line rv = JNI_CreateJavaVM(jvm, (void**)&env, &args);
+
+The solution is to download the jdk that is for 32 bits Windows and of course change the path you.
+
+Now the next step is to link the jvm.lib from jdk you have downloaded:
+
+![obraz](https://user-images.githubusercontent.com/24940166/32244261-4e09a628-be78-11e7-9f8b-2c20a80588e2.png)
+
 
 
 ### About the code:
@@ -44,17 +54,7 @@ But basicly tl;dr is that you have:
 - one java file with it's structure that is class and within main function and other function
 - one C++ file with create jvm function that will create you something like an java instance, one invoke_class where you define all the java classes, functions and arguments you want to pass into this functions, one main where you just run everything
 
-Now you can have the following problem like me:
 
-I had 32 bits compiler in code::blocks and 64bit jdk(info from stackoverflow https://stackoverflow.com/questions/17070879/jni-java-to-c-in-eclipse-undefined-reference-to-imp-jni-createjavavm12 ) because i get error
-obj\Debug\main.o||In function `Z9create_vmPP7JavaVM_':|
-C:\workspaceCodeBlocks\callingjavafromc\main.cpp|15|undefined reference to `_imp__JNI_CreateJavaVM@12'| ) in line rv = JNI_CreateJavaVM(jvm, (void**)&env, &args);
-
-The solution is to download the jdk that is for 32 bits Windows and of course change the path you.
-
-Now the next step is to link the jvm.lib from jdk you have downloaded:
-
-![obraz](https://user-images.githubusercontent.com/24940166/32244261-4e09a628-be78-11e7-9f8b-2c20a80588e2.png)
 
 
 
