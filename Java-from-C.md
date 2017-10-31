@@ -2,6 +2,7 @@
 ### Before you start coding:
 
 First what you will need to have are changes in a compiler. Since this mix of java and C++ use a library "jni.h" from java in C++ code you need to link that library. If you use code blocks like me you can do this by going to: Settings-> Compiler..-> Search directories and add two paths to where you have jdk(mentioned from now as pathToJdk.
+You have to add them in both Compiler and Linker bookmark.
 Things you have to add are:
 ```sh
 "pathToJdk\include"
@@ -43,10 +44,17 @@ But basicly tl;dr is that you have:
 - one java file with it's structure that is class and within main function and other function
 - one C++ file with create jvm function that will create you something like an java instance, one invoke_class where you define all the java classes, functions and arguments you want to pass into this functions, one main where you just run everything
 
-New problems:
-I have 32 bits compiler and 64bit jdk(info from stackoverflow https://stackoverflow.com/questions/17070879/jni-java-to-c-in-eclipse-undefined-reference-to-imp-jni-createjavavm12 ) because i get error
+Now you can have the following problem like me:
+
+I had 32 bits compiler in code::blocks and 64bit jdk(info from stackoverflow https://stackoverflow.com/questions/17070879/jni-java-to-c-in-eclipse-undefined-reference-to-imp-jni-createjavavm12 ) because i get error
 obj\Debug\main.o||In function `Z9create_vmPP7JavaVM_':|
 C:\workspaceCodeBlocks\callingjavafromc\main.cpp|15|undefined reference to `_imp__JNI_CreateJavaVM@12'| ) in line rv = JNI_CreateJavaVM(jvm, (void**)&env, &args);
+
+The solution is to download the jdk that is for 32 bits Windows and of course change the path you.
+
+Now the next step is to link the jvm.lib from jdk you have downloaded:
+
+![obraz](https://user-images.githubusercontent.com/24940166/32244261-4e09a628-be78-11e7-9f8b-2c20a80588e2.png)
 
 
 
