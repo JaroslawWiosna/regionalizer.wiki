@@ -1,8 +1,8 @@
 ## In our repository we use the Labels in the following way:
 ### PRIOS:
-Prios are given to each issue in order to see what impact they have on the code/project/other contributors and how important they are. The one with the highest prio should be handled first. Here is the list of prio labels we use"
+Prios are given to **each issue** in order to see what impact they have on the code/project/other contributors and how important they are. The one with the highest prio should be handled first. Here is the list of prio labels we use:
 
-***
+
 
 ![obraz](https://user-images.githubusercontent.com/24940166/32277183-e8d5e42a-bf11-11e7-832e-03fc26f376f6.png)
 
@@ -18,4 +18,12 @@ This label is the lowest prio in whithin the issues. It is given to issues that 
 
 ***
 
-### PRIOS:
+### Other labels:
+
+We use also other lables to state fast additional information about each issue that distinct it from others:
+
+![obraz](https://user-images.githubusercontent.com/24940166/32277923-555ce22c-bf14-11e7-9302-aa4c0ff4ffe1.png)
+
+This means that simply some bug was being found in the code, CI, tests or database. Additional required prio label will inform how fast should this bug be fixed and comment in issue will inform who will handle it.
+
+
