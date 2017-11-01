@@ -37,3 +37,7 @@ This means that we are looking for a posible contributor to handle the issue or 
 ![obraz](https://user-images.githubusercontent.com/24940166/32278513-3b7ea8ac-bf16-11e7-90a0-366721af8c00.png)
 
 In the future it might happened that some issue will duplicate another issue from the past that is closed or open. In this case the duplicated issue should be marked with duplicate label and the information about the dublicated issue should be given in the comment in the first appropriate issue. In case the issue is duplicating the closed problem. The closed problem should be re-opened.
+
+![obraz](https://user-images.githubusercontent.com/24940166/32278771-03454882-bf17-11e7-9683-6c6f58e171e8.png)
+
+It is for the issues that are not question or research task but a **code task** to do, like upgrading existing or creating new feature to the project, or a tools that will impact the code or give us more possibilites like bigger database, clean code, new tests, new travis functions etc.
