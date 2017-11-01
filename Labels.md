@@ -26,4 +26,7 @@ We use also other lables to state fast additional information about each issue t
 
 This means that simply some bug was being found in the code, CI, tests or database. Additional required prio label will inform how fast should this bug be fixed and comment in issue will inform who will handle it.
 
+![obraz](https://user-images.githubusercontent.com/24940166/32278155-08b51056-bf15-11e7-922d-ba228388b8cb.png)
+
+This label is informing us that issue is most likely research task or question from another contributor. If it is a research task the issue is being closed when the information page will be created on our project wiki. If it is a question from another contributor it will closed when the question will be answered completly or the person who asked will find the answer on his own.
 
