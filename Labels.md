@@ -30,3 +30,6 @@ This means that simply some bug was being found in the code, CI, tests or databa
 
 This label is informing us that issue is most likely research task or question from another contributor. If it is a research task the issue is being closed when the information page will be created on our project wiki. If it is a question from another contributor it will closed when the question will be answered completly or the person who asked will find the answer on his own.
 
+![obraz](https://user-images.githubusercontent.com/24940166/32278351-b910d20a-bf15-11e7-8118-0a4a6b20d3a2.png)
+
+This means that we are looking for a posible contributor to handle the issue or help the current contributors handling it(in case of very big problems or case like large research task). Should be removed when the help will be found.
