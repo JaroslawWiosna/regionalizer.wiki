@@ -1,3 +1,5 @@
+### WARNING BEFORE YOU START DOING IT:
+Be aware that this is just to run java in C/C++. All the options applied to your compiler will damage any building/running normal c/c++ files so if you will want to run regular c/c++ files after this you will have to clean everything you will add in the following instruction below.
 
 ### Before you start coding:
 
