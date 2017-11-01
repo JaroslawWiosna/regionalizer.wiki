@@ -25,7 +25,7 @@ Now the next step is to link the jvm.lib from jdk you have downloaded:
 
 ![obraz](https://user-images.githubusercontent.com/24940166/32244261-4e09a628-be78-11e7-9f8b-2c20a80588e2.png)
 
-From now on you should be able to build the project but if you will try to run it you will get an error about the next missing thing that is jvm.dll. From what I have read there is a few solutions like adding it to PATH in system etc. but none of them worked for me so far. I have it in jdk but can not link it with code blocks. Also remember to do not download dll from the internet as it may corrupt your system. If you do not have it just reinstall jdk.
+From now on you should be able to build the project but if you will try to run it you will get an error about the next missing thing that is jvm.dll. From what I have read there is a few solutions like adding it to PATH in system etc. but none of them worked for me so far. I have it in jdk but can not link it with code blocks. Also remember to do not download dll from the internet as it may corrupt your system(like can inject virus into your system!). If you do not have it just reinstall jdk.
 
 ### About the code:
 
