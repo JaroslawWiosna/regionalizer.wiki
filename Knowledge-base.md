@@ -1,3 +1,4 @@
  - [machine learning](https://github.com/JaroslawWiosna/regionalizer/wiki/Machine-learning-knowledge-base)
+ - [k-means clustering](https://github.com/JaroslawWiosna/regionalizer/wiki/k-means-clustering)
  - [Clang - clean code](https://github.com/JaroslawWiosna/regionalizer/wiki/Clang)
  - [Java from C](https://github.com/JaroslawWiosna/regionalizer/wiki/Java-from-C)
