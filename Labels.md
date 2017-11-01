@@ -4,11 +4,11 @@ Prios are given to **each issue** in order to see what impact they have on the c
 
 
 
-![obraz](https://user-images.githubusercontent.com/24940166/32277183-e8d5e42a-bf11-11e7-832e-03fc26f376f6.png)
+![obraz](https://user-images.githubusercontent.com/24940166/32281699-e5ace0d8-bf1f-11e7-8347-39b864ad1708.png)
 
 This label is given to issues that are the most important to be handled as they might impact other contributors in any way including stopping them from delivering or creating code for the project. They should be handled first.
 
-![obraz](https://user-images.githubusercontent.com/24940166/32277494-e91dd8f6-bf12-11e7-8137-b77a82502ecf.png)
+![obraz](https://user-images.githubusercontent.com/24940166/32281730-fdf0b994-bf1f-11e7-9aad-232e59086db6.png)
 
 This label is given to issues that do not impact other peoples work but are also important. For example issues that are part of the upcoming release. After each planing meeting or decision about the release content this label should be attached to appropriate existing or newly created issues.
 
