@@ -41,3 +41,8 @@ In the future it might happened that some issue will duplicate another issue fro
 ![obraz](https://user-images.githubusercontent.com/24940166/32278771-03454882-bf17-11e7-9683-6c6f58e171e8.png)
 
 It is for the issues that are not question or research task but a **code task** to do, like upgrading existing or creating new feature to the project, or a tools that will impact the code or give us more possibilites like bigger database, clean code, new tests, new travis functions etc.
+
+![obraz](https://user-images.githubusercontent.com/24940166/32279327-ba8455dc-bf18-11e7-9a60-e4d1a57d2193.png)
+
+
+![obraz](https://user-images.githubusercontent.com/24940166/32279360-d59b8214-bf18-11e7-860b-9f05f13b0e52.png)
