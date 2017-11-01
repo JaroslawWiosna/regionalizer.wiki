@@ -33,3 +33,7 @@ This label is informing us that issue is most likely research task or question f
 ![obraz](https://user-images.githubusercontent.com/24940166/32278351-b910d20a-bf15-11e7-8118-0a4a6b20d3a2.png)
 
 This means that we are looking for a posible contributor to handle the issue or help the current contributors handling it(in case of very big problems or case like large research task). Should be removed when the help will be found.
+
+![obraz](https://user-images.githubusercontent.com/24940166/32278513-3b7ea8ac-bf16-11e7-90a0-366721af8c00.png)
+
+In the future it might happened that some issue will duplicate another issue from the past that is closed or open. In this case the duplicated issue should be marked with duplicate label and the information about the dublicated issue should be given in the comment in the first appropriate issue. In case the issue is duplicating the closed problem. The closed problem should be re-opened.
