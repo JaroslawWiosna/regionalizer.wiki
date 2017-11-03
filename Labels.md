@@ -28,7 +28,7 @@ This means that simply some bug was being found in the code, CI, tests or databa
 
 ![obraz](https://user-images.githubusercontent.com/24940166/32278155-08b51056-bf15-11e7-922d-ba228388b8cb.png)
 
-This label is informing us that issue is most likely research task or question from another contributor. If it is a research task the issue is being closed when the information page will be created on our project wiki. If it is a question from another contributor it will closed when the question will be answered completly or the person who asked will find the answer on his own.
+This label is informing us that issue is is a question from a contributor to other contributors. For example if we want to introduce the change but we are not sure about some details or can't find an iformation online how to solve particular problem stopping us from development. The issue like this will be closed when the question will be answered completly or the person who asked will find the answer on his own(in the second case the author is obligated to make a comment about it and close the issue).
 
 ![obraz](https://user-images.githubusercontent.com/24940166/32278351-b910d20a-bf15-11e7-8118-0a4a6b20d3a2.png)
 
@@ -42,7 +42,12 @@ In the future it might happened that some issue will duplicate another issue fro
 
 It is for the issues that are not question or research task but a **code task** to do, like upgrading existing or creating new feature to the project, or a tools that will impact the code or give us more possibilites like bigger database, clean code, new tests, new travis functions etc.
 
+![obraz](https://user-images.githubusercontent.com/24940166/32390602-4d85923a-c0cf-11e7-8e96-030f261dde14.png)
+
+This label is informing us that issue is research task. In this case the issue is being closed when the information page will be created on our project wiki in the "Knowledge base" part.
+
 ![obraz](https://user-images.githubusercontent.com/24940166/32279327-ba8455dc-bf18-11e7-9a60-e4d1a57d2193.png)
+
 
 
 ![obraz](https://user-images.githubusercontent.com/24940166/32279360-d59b8214-bf18-11e7-860b-9f05f13b0e52.png)
