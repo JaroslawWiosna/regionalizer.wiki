@@ -56,8 +56,3 @@ Issues with this label are the one that requires implementing some bigger improv
 
 This label is for issues that were **not solved** but we **resigned from them** due to multiple possible reasons.
 
-![obraz](https://user-images.githubusercontent.com/24940166/32279327-ba8455dc-bf18-11e7-9a60-e4d1a57d2193.png)
-
-
-
-![obraz](https://user-images.githubusercontent.com/24940166/32279360-d59b8214-bf18-11e7-860b-9f05f13b0e52.png)
