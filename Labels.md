@@ -42,9 +42,19 @@ In the future it might happened that some issue will duplicate another issue fro
 
 It is for the issues that are not question or research task but a **code task** to do, like upgrading existing or creating new feature to the project, or a tools that will impact the code or give us more possibilites like bigger database, clean code, new tests, new travis functions etc.
 
+TO BE CHANGED BY JAREK
+
 ![obraz](https://user-images.githubusercontent.com/24940166/32390602-4d85923a-c0cf-11e7-8e96-030f261dde14.png)
 
 This label is informing us that issue is research task. In this case the issue is being closed when the information page will be created on our project wiki in the "Knowledge base" part.
+
+![obraz](https://user-images.githubusercontent.com/24940166/32390912-77fa1a9e-c0d0-11e7-862a-21812e04b02b.png)
+
+Issues with this label are the one that requires implementing some bigger improvement to the project like a code for a new class or feature, new tool for the project, unit tests for example for the whole class or database files for new countries. They require more time and work than the one tagged as enhacement.
+
+![obraz](https://user-images.githubusercontent.com/24940166/32391100-2ae705fe-c0d1-11e7-93b1-6c20ed6d1599.png)
+
+This label is for issues that were **not solved** but we **resigned from them** due to multiple possible reasons.
 
 ![obraz](https://user-images.githubusercontent.com/24940166/32279327-ba8455dc-bf18-11e7-9a60-e4d1a57d2193.png)
 
