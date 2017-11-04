@@ -7,3 +7,4 @@ Task for the future:
 6) Splitting big functions to smaller one
 7) coverity - page on wiki
 8) CMAKE_SOURCE_DIR in unitests
+9) Description of getTheClosestCityThatIsBiggerThanMe needs to be changed. It is out-dated
