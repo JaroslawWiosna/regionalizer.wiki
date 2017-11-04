@@ -5,3 +5,5 @@ Task for the future:
 4) connecting "Closest City" class with records we get of best captials
 5) database files for new countries
 6) Splitting big functions to smaller one
+7) coverity - page on wiki
+8) CMAKE_SOURCE_DIR in unitests
