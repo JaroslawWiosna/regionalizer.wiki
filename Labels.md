@@ -40,9 +40,9 @@ In the future it might happened that some issue will duplicate another issue fro
 
 ![obraz](https://user-images.githubusercontent.com/24940166/32278771-03454882-bf17-11e7-9683-6c6f58e171e8.png)
 
-It is for the issues that are not question or research task but a **code task** to do, like upgrading existing or creating new feature to the project, or a tools that will impact the code or give us more possibilites like bigger database, clean code, new tests, new travis functions etc.
+~~It is for the issues that are not question or research task but a **code task** to do, like upgrading *existing* feature to the project, or a tools that will impact the code or give us more possibilites like bigger database, clean code, new tests, new travis functions etc.~~ 
 
-TO BE CHANGED BY JAREK
+This label is deprecated. Please, use `improvement` instead
 
 ![obraz](https://user-images.githubusercontent.com/24940166/32390602-4d85923a-c0cf-11e7-8e96-030f261dde14.png)
 
