@@ -5,3 +5,4 @@ Welcome to the regionalizer wiki!
  - [Knowledge base](https://github.com/JaroslawWiosna/regionalizer/wiki/Knowledge-base)
  - [Backlog](https://github.com/JaroslawWiosna/regionalizer/wiki/Backlog)
  - [Labels](https://github.com/JaroslawWiosna/regionalizer/wiki/Labels)
+ - [Gif hosting for README.md](https://github.com/JaroslawWiosna/regionalizer/wiki/Gif-hosting-for-README.md)
