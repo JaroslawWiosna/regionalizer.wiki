@@ -2,3 +2,4 @@
  - [k-means clustering](https://github.com/JaroslawWiosna/regionalizer/wiki/k-means-clustering)
  - [Clang - clean code](https://github.com/JaroslawWiosna/regionalizer/wiki/Clang)
  - [Java from C](https://github.com/JaroslawWiosna/regionalizer/wiki/Java-from-C)
+ - [threading](https://github.com/JaroslawWiosna/regionalizer/wiki/threading)
