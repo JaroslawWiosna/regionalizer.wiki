@@ -1,6 +1,6 @@
 Task for the future:
 1) updating Java from C wiki page in solution for running the build C/C++ files
-2) updating other classes with unittests
+2) unittests(mandatory when delivering new class, namespace of fix for a bug)
 3) wiki page with all knowledge about sup repos we have since we have one in our repo
 4) connecting "Closest City" class with records we get of best captials
 5) database files for new countries
