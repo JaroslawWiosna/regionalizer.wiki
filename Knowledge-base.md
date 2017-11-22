@@ -4,3 +4,4 @@
  - [Java from C](https://github.com/JaroslawWiosna/regionalizer/wiki/Java-from-C)
  - [threading](https://github.com/JaroslawWiosna/regionalizer/wiki/threading)
  - [submodules](https://github.com/JaroslawWiosna/regionalizer/wiki/submodules)
+ - [histogram](https://github.com/JaroslawWiosna/regionalizer/wiki/histogram)
